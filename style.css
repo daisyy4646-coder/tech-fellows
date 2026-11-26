@@ -1,0 +1,125 @@
+/* Task 1: Font Stacks 
+
+.sans {
+    font-family: "Segoe UI", Arial, Helvetica, sans-serif;
+}
+
+.serif {
+    font-family: Georgia, "Times New Roman", serif;
+}
+
+.mono {
+    font-family: Consolas, "Courier New", monospace;
+} */
+
+/* Task 2: Google Fonts and CSS Variables 
+body p{
+  font-family: "Agrave Pro", cursive;
+  font-optical-sizing: auto;
+  font-weight: <weight>;
+  font-style: normal;
+}
+
+h1,h2,h3{
+  font-family: "Science Gothic", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: <weight>;
+  font-style: normal;
+  font-variation-settings:
+    "slnt" 0,
+    "wdth" 100,
+    "CTRS" 0;
+} */
+
+
+/* Task 3: CSS Units 
+.parent {
+    font-size: 20px;
+}
+
+.em-text {
+    font-size: 1.5em;
+}
+
+.rem-text {
+    font-size: 1.5rem;
+}
+
+.nested {
+    font-size: 1.5em;
+}
+
+.nested p {
+    font-size: 1em;
+} */
+
+/* Task 4: Type Scale and Readability 
+html {
+    font-size: 16px;
+}
+
+body {
+    line-height: 1.6  ;
+}
+
+h1 {
+    font-size: 2.5rem;
+}
+
+h2 {
+    font-size: 2rem;
+}
+
+h3 {
+    font-size: 1.5rem;
+}
+
+h4 {
+    font-size: 1.25rem;
+}
+
+p {
+    font-size: 1rem;
+    max-width: 65ch;
+} */
+
+
+/* Task 6: link 
+
+ Normal unvisited link 
+a:link {
+    color: blue;
+}
+
+ Visited link 
+a:visited {
+    color: purple;
+}
+
+Mouse hover 
+a:hover {
+    color: red;
+}
+
+ Link while clicking 
+a:active {
+    color: green;
+}
+
+Explanation:
+The order matters because these selectors have the same specificity.
+When multiple rules apply, the later rule can override the earlier one. */
+
+/* Make all form controls use the body font */
+input,
+textarea,
+select,
+button {
+    font: inherit;
+}
+
+/* Style input placeholder */
+input::placeholder {
+    color: gray;
+    font-style: italic;
+}
