@@ -1,125 +1,141 @@
-/* Task 1: Font Stacks 
-
-.sans {
-    font-family: "Segoe UI", Arial, Helvetica, sans-serif;
+/* Task 1: Box Anatomy */
+.box {
+    width: 200px;
+    height: 100px;
+    padding: 20px;
+    border: 5px solid navy;
+    margin: 30px;
+    background-color: lightblue;
 }
 
-.serif {
-    font-family: Georgia, "Times New Roman", serif;
+/* Task 2: Box Sizing */
+*, *::before, *::after {
+    box-sizing: border-box;
 }
 
-.mono {
-    font-family: Consolas, "Courier New", monospace;
-} */
+/* Task 3: Padding Shorthand */
 
-/* Task 2: Google Fonts and CSS Variables 
-body p{
-  font-family: "Agrave Pro", cursive;
-  font-optical-sizing: auto;
-  font-weight: <weight>;
-  font-style: normal;
+.padding-box {
+    width: 250px;
+    background-color: lightblue;
+    border: 2px solid navy;
+    margin: 15px;
+}       
+
+.box1 {
+    padding: 10px;
+} /* All four sides = 10px */
+
+.box2 {
+    padding: 10px 30px;
+}/* Top and bottom = 10px
+   Right and left = 30px */
+
+.box3 {
+    padding: 10px 30px 20px;
+}/* Top = 10px
+   Right and left = 30px
+   Bottom = 20px */
+
+.box4 {
+    padding: 5px 10px 15px 20px;
+}/* Top = 5px , Right = 10px , Bottom = 15px , Left = 20px */
+
+/* Task 4: Centering with max-width */
+
+.container {
+    max-width: 600px;
+    margin: 0 auto;
+    border: 1px solid navy;
+    padding: 20px;
+    background-color: lightblue;
 }
 
-h1,h2,h3{
-  font-family: "Science Gothic", sans-serif;
-  font-optical-sizing: auto;
-  font-weight: <weight>;
-  font-style: normal;
-  font-variation-settings:
-    "slnt" 0,
-    "wdth" 100,
-    "CTRS" 0;
-} */
-
-
-/* Task 3: CSS Units 
-.parent {
-    font-size: 20px;
+.container2 {
+    width: 600px;
+    margin: 20px auto;
+    border: 1px solid red;
+    padding: 20px;
+    background-color: lightyellow;
 }
 
-.em-text {
-    font-size: 1.5em;
+/* Task 5: Margin Collapsing */
+.para1 {
+    margin-bottom: 40px;
+    background-color: lightblue;
+    padding: 10px;
 }
 
-.rem-text {
-    font-size: 1.5rem;
+.para2 {
+    margin-top: 20px;
+    background-color: lightgreen;
+    padding: 10px;
 }
 
-.nested {
-    font-size: 1.5em;
+/* Task 6: Inline vs Block */
+
+.inline-box {
+    width: 150px;
+    height: 50px;
+    margin-top: 20px;
+    background-color: lightblue;
+    border: 1px solid navy;
 }
 
-.nested p {
-    font-size: 1em;
-} */
-
-/* Task 4: Type Scale and Readability 
-html {
-    font-size: 16px;
+.inline-block {
+    display: inline-block;
+    width: 150px;
+    height: 50px;
+    margin-top: 20px;
+    background-color: lightgreen;
+    border: 1px solid navy;
+}
+.button {
+    display: inline-block;
+    padding: 12px 25px;
+    background-color: blue;
+    color: white;
+    text-decoration: none;
+    border-radius: 8px;
 }
 
-body {
-    line-height: 1.6  ;
+/* Task 7: Borders, Radius and Shadow */
+
+.card {
+    width: 300px;
+    padding: 20px;
+    margin: 30px;
+    border: 2px solid navy;
+    border-bottom: 4px solid orange;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+    background-color: white;
 }
 
-h1 {
-    font-size: 2.5rem;
+.circle {
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    background-color: lightblue;
+    border: 2px solid navy;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    margin: 20px;
 }
 
-h2 {
-    font-size: 2rem;
+/* Task 9: Debug Challenge */
+
+.task9 .card {
+    width: 300px; /* Mistake : Width needs a unit. */
+    padding: 10px 20px 30px 40px; /* Mistake : Padding accepts maximum 4 values.*/
+    margin: 0 auto; /* Mistake : Centering uses auto, not center. */   
+    border: 2px solid red;
+    border-radius: 10px; /* Mistake: Border-radius needs a unit. */
+    box-sizing: border-box; /* Mistake : Correct value is border-box, not border. */
 }
 
-h3 {
-    font-size: 1.5rem;
-}
-
-h4 {
-    font-size: 1.25rem;
-}
-
-p {
-    font-size: 1rem;
-    max-width: 65ch;
-} */
 
 
-/* Task 6: link 
-
- Normal unvisited link 
-a:link {
-    color: blue;
-}
-
- Visited link 
-a:visited {
-    color: purple;
-}
-
-Mouse hover 
-a:hover {
-    color: red;
-}
-
- Link while clicking 
-a:active {
-    color: green;
-}
-
-Explanation:
-The order matters because these selectors have the same specificity.
-When multiple rules apply, the later rule can override the earlier one. */
-
-/* Make all form controls use the body font */
-input,
-textarea,
-select,
-button {
-    font: inherit;
-}
-
-/* Style input placeholder */
-input::placeholder {
-    color: gray;
-    font-style: italic;
-}

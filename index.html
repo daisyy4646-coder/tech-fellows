@@ -1,0 +1,116 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Day 13 - CSS Box Model</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1>Day 13 - CSS Box Model and Spacing</h1>
+
+    <h2>Task 1: Box Anatomy</h2>
+
+    <div class="box">
+        This is my box
+    </div>
+
+    <h2>Task 2: Box Sizing</h2>
+    <div class="box border-box">
+        Border Box
+    </div>
+
+<section>
+    <h2>Task 3: Padding Shorthand</h2>
+
+    <div class="padding-box box1">
+        Padding: 10px
+    </div>
+
+    <div class="padding-box box2">
+        Padding: 10px 30px
+    </div>
+
+    <div class="padding-box box3">
+        Padding: 10px 30px 20px
+    </div>
+
+    <div class="padding-box box4">
+        Padding: 5px 10px 15px 20px
+    </div>
+</section>
+
+<section>
+    <h2>Task 4: Centering with max-width</h2>
+
+    <div class="container">
+        <h3>Container</h3>
+        <p>This container adjusts according to the browser width.</p>
+    </div>
+
+    <div class="container2">
+        <h3>Fixed Width Container</h3>
+        <p>This container has a fixed width of 600px.</p>
+    </div>
+</section>
+
+<section>
+    <h2>Task 5: Margin Collapsing</h2>
+
+    <p class="para1">
+        This is the first paragraph.
+        It has a bottom margin of 40px.
+    </p>
+
+    <p class="para2">
+        This is the second paragraph.
+        It has a top margin of 20px.
+    </p>
+</section>
+
+<section>
+    <h2>Task 6: Inline vs Block</h2>
+
+    <h3>Inline Elements</h3>
+
+    <span class="inline-box">Box 1</span>
+    <span class="inline-box">Box 2</span>
+    <span class="inline-box">Box 3</span>
+
+    <h3>Inline-block Elements</h3>
+
+    <span class="inline-block">Box 1</span>
+    <span class="inline-block">Box 2</span>
+    <span class="inline-block">Box 3</span>
+
+    <h3>Link as a Button</h3>
+
+    <a href="#" class="button">Click Here</a>
+</section>
+
+<section>
+    <h2>Task 7: Borders, Radius and Shadow</h2>
+
+    <div class="card">
+        <h3>My CSS Card</h3>
+        <p>This card demonstrates border, border-radius and box-shadow.</p>
+    </div>
+
+    <h3>Circle Shape</h3>
+
+    <div class="circle">
+        Circle
+    </div>
+</section>
+
+<section class="task9">
+    <h2>Task 9: Debug Challenge</h2>
+
+    <div class="card">
+        <h3 id="title">Welcome</h3>
+        <p class="highlight">Course</p>
+    </div>
+</section>
+
+</body>
+</html>
